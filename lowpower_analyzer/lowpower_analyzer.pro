@@ -13,6 +13,7 @@ CONFIG += c++17
 # In order to do so, uncomment the following line.
 #DEFINES += QT_DISABLE_DEPRECATED_BEFORE=0x060000    # disables all the APIs deprecated before Qt 6.0.0
 
+#E:\qt\5.15.2\msvc2019_64\bin\windeployqt.exe lowpower_analyzer.exe
 SOURCES += \
     main.cpp \
     mainwindow.cpp \

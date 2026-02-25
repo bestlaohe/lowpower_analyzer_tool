@@ -100,7 +100,7 @@ void MainWindow::readProductSerialPortData() {
     processReceivedData(dataTemp);//数据处理在这，可以封装一个类去处理
 
 
-    // ui->msgEdit->appendPlainText(QString::fromUtf8(dataTemp));
+    ui->msgEdit->appendPlainText(QString::fromUtf8(dataTemp));
     productSerialPortBuf.clear();  // 清除缓冲区
 }
 
